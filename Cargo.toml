@@ -1,0 +1,31 @@
+[package]
+name = "app-banner"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Zero-dependency startup banner for Rust CLI applications"
+authors = ["Daniel Dias <8139890+Daniel-Dos@users.noreply.github.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Daniel-Dos/app-banner"
+homepage = "https://github.com/Daniel-Dos/app-banner"
+documentation = "https://docs.rs/app-banner"
+readme = "README.md"
+keywords = ["banner", "ascii-art", "cli", "terminal", "startup"]
+categories = ["command-line-interface", "text-processing"]
+include = [
+    "src/**",
+    "examples/**",
+    "tests/**",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[features]
+default = []
+
+[dependencies]
